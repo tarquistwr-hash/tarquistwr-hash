@@ -1,7 +1,5 @@
 # Alejandro Tarquis Melgares
 
-Seguridad física y privada en transición hacia ciberseguridad, GRC e IA aplicada a seguridad.
-
 ## Proyectos propios
 
 - [Caso Atalaya](https://github.com/tarquistwr-hash/caso-atalaya): caso de seguridad convergente para un family office ficticio. Hecho: SGSI ISO/IEC 27001 y validador en Python. Previsto: herramienta de IA y su gobernanza ISO/IEC 42001.
